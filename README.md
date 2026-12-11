@@ -25,7 +25,7 @@ docker compose stop
 После успешных проверок публикуются образы `taski_backend`,
 `taski_frontend` и `taski_gateway` с тегами `latest` и SHA коммита.
 
-Для публикации задайте переменную `DOCKERHUB_USERNAME` и секрет
+Для публикации в аккаунте Docker Hub `n1ks1` задайте секрет
 `DOCKERHUB_TOKEN` с правом записи. Для уведомлений задайте секреты
 `TELEGRAM_BOT_TOKEN` и `TELEGRAM_CHAT_ID`.
 Линтер и тесты работают и до настройки этих параметров.
