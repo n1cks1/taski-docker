@@ -28,6 +28,7 @@ docker compose stop
 Для публикации задайте переменную `DOCKERHUB_USERNAME` и секрет
 `DOCKERHUB_TOKEN` с правом записи. Для уведомлений задайте секреты
 `TELEGRAM_BOT_TOKEN` и `TELEGRAM_CHAT_ID`.
+Линтер и тесты работают и до настройки этих параметров.
 
 ## Сервер
 
